@@ -1,5 +1,9 @@
 # ParaCut
 
+## Optional local subtitle text workbench
+
+[CaptionBridge369](apps/desktop/public/tools/captionbridge/index.html) is a separate offline-capable manual subtitle-text workbench for a bounded SRT/WebVTT subset. Open it from the Studio Creative Title Deck link (new tab) or from the Pages path `tools/captionbridge/index.html`. It lets you inspect finite timestamp order/intervals and explicitly convert supported cue text. It does not import into ParaCut's timeline, process media, transcribe speech, alter T1 titles, publish, or verify rights. Existing Studio project and ledger remain untouched. Its own local session and manual backups are independent. Original MIT notice and exact source tests are retained.
+
 ## ◆ ParaCut Studio R8.9 — REEL Originals Verified-Byte Intake
 
 R8.9 brings the actual **REEL → CineSwarm → ParaCut** editorial handoff into ParaCut's browser Studio. Under **Project Media → REEL Originals**, choose the existing first-shot master MP4 and its **unsigned** native CineSwarm evidence JSON, click **Inspect & hash MP4**, and only after an exact SHA-256 match separately click **Add exact master to V1**. ParaCut probes the real media file, stages its normal `asset.added`, `clip.appended` and muted-source-audio edits, and commits a real timeline clip with undo/redo and evidence-hash details in the native `paracut.studio.draft.v3` asset/receipt ledger. No media auto-load, uploads, local GPU calls, mock renders or rights/publishing authorization. [R8.9 guide](docs/STUDIO_R89.md).
